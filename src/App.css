@@ -1,0 +1,47 @@
+#count{
+  border-color: aqua;
+  border-style: dashed;
+  border-width: 3px;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color:aquamarine;
+  position: static;
+}
+#click{
+  padding: 10px;
+  font-size: 20px;  
+  border: 1px solid white;
+  border-radius: 5px;
+ 
+}
+#click:hover{
+  background-color: black;
+  color: white; 
+}
+
+h1{
+  color: white;
+}
+
+.headerrs{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2px solid white;
+  border: 2px solid white;
+  border-style: dashed;
+
+  margin: auto;
+
+}
+.headerrs:hover{
+  background-color:lightblue;
+  color: white;
+}
+
+
